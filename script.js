@@ -75,3 +75,39 @@ document.querySelectorAll('.popup-overlay').forEach(overlay => {
 
 
 console.log("Journal page ready");
+
+// About Me Modal
+const aboutBtn = document.getElementById("aboutBtn");
+const aboutModal = document.getElementById("aboutModal");
+const closeAbout = document.getElementById("closeAbout");
+
+aboutBtn.onclick = function() {
+  aboutModal.style.display = "block";
+}
+
+closeAbout.onclick = function() {
+  aboutModal.style.display = "none";
+}
+
+// Skills Modal
+const skillsBtn = document.getElementById("skillsBtn");
+const skillsModal = document.getElementById("skillsModal");
+const closeSkills = document.getElementById("closeSkills");
+
+skillsBtn.onclick = function() {
+  skillsModal.style.display = "block";
+}
+
+closeSkills.onclick = function() {
+  skillsModal.style.display = "none";
+}
+
+// Close modals when clicking outside
+window.onclick = function(event) {
+  if (event.target == aboutModal) {
+    aboutModal.style.display = "none";
+  }
+  if (event.target == skillsModal) {
+    skillsModal.style.display = "none";
+  }
+}
